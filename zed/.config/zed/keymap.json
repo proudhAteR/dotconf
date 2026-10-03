@@ -6,78 +6,83 @@
 // To see the default key bindings run `zed: open default keymap`
 // from the command palette.
 [
-    {
-        "context": "Workspace",
-        "bindings": {
-            "shift shift": "file_finder::Toggle"
-        },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "shift shift": "file_finder::Toggle"
     },
-    {
-        "context": "Editor && vim_mode == insert",
-        "bindings": {
-            // "j k": "vim::NormalBefore"
-        },
+  },
+  {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {
+      // "j k": "vim::NormalBefore"
     },
-    {
-        "context": "Editor",
-        "bindings": {
-            "alt-cmd-;": [
-                "workspace::SendKeystrokes",
-                "cmd-right ;"
-            ]
-        }
-    },
-    {
-        "context": "Workspace",
-        "bindings": {
-            "alt-cmd-enter": "workspace::ToggleRightDock"
-        }
-    },
-    {
-        "context": "Workspace",
-        "bindings": {
-            "cmd-shift-g": "git_panel::Toggle"
-        }
-    },
-    {
-        "context": "Editor",
-        "bindings": {
-            "alt-enter": "editor::ToggleCodeActions"
-        }
-    },
-    {
-        "context": "Editor",
-        "bindings": {
-            "alt-cmd-v": "markdown::OpenPreviewToTheSide"
-        }
-    },
-    {
-        "context": "!ContextEditor > (Editor && mode == full)",
-        "bindings": {
-            "cmd-:": "editor::ToggleInlayHints"
-        }
-    },
-    {
-        "bindings": {
-            "ctrl-f": "project_panel::FoldDirectory"
-        }
-    },
-    {
-        "context": "Terminal",
-        "bindings": {
-            "cmd-t": "workspace::NewTerminal"
-        }
-    },
-    {
-        "context": "Pane",
-        "bindings": {
-            "ctrl-shift-g": "search::SelectPreviousMatch"
-        }
-    },
-    {
-        "context": "Pane",
-        "unbind": {
-            "cmd-shift-g": "search::SelectPreviousMatch"
-        }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-alt-;": [
+        "workspace::SendKeystrokes",
+        "cmd-right ;"
+      ]
     }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "alt-cmd-enter": "workspace::ToggleRightDock"
+    }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "cmd-shift-g": "git_panel::Toggle"
+    }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "alt-enter": "editor::ToggleCodeActions"
+    }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "alt-cmd-v": "markdown::OpenPreviewToTheSide"
+    }
+  },
+  {
+    "context": "!ContextEditor > (Editor && mode == full)",
+    "bindings": {
+      "cmd-:": "editor::ToggleInlayHints"
+    }
+  },
+  {
+    "bindings": {
+      "ctrl-f": "project_panel::FoldDirectory"
+    }
+  },
+  {
+    "context": "Terminal",
+    "bindings": {
+      "cmd-t": "workspace::NewTerminal"
+    }
+  },
+  {
+    "context": "Pane",
+    "bindings": {
+      "ctrl-shift-g": "search::SelectPreviousMatch"
+    }
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "cmd-shift-g": "search::SelectPreviousMatch"
+    }
+  },
+  {
+    "bindings": {
+      "cmd-shift-g g": "git_graph::Open"
+    }
+  }
 ]

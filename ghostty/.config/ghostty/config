@@ -58,7 +58,8 @@ macos-titlebar-style = tabs
 
 # Font
 font-size = 15
-font-family = Lilex
+font-family = MonoLisa Nerd Font Mono
+font-thicken = true
 
 # Cursor configurarion
 cursor-style = block

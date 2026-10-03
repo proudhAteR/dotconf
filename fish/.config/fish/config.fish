@@ -86,7 +86,7 @@ if status is-interactive
     # Git
     abbr --add g "git"
     abbr --add ga "git add"
-    abbr --add gaa "git add ."
+    abbr --add gaa "git add -A"
     abbr --add gc 'git commit -m'
     abbr --add gca 'git commit -am'
     abbr --add game "git commit --amend --no-edit"

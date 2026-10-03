@@ -21,7 +21,7 @@ SCRIPT_DIR="$(cd "$(dirname "$SOURCE")" && pwd)"
 
 GHOSTTY_CFG="$SCRIPT_DIR/ghostty/.config/ghostty/config"
 ZED_CFG="$SCRIPT_DIR/zed/.config/zed/settings.json"
-STYLUS_CFG="$SCRIPT_DIR/stylus/.config/stylus/style.css"
+STYLUS_CFG="$SCRIPT_DIR/stylus/.config/stylus/style.user.css"
 
 # Detect sed flavor (BSD vs GNU)
 if sed --version >/dev/null 2>&1; then

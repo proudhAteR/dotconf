@@ -1,6 +1,6 @@
 /* ---- Font stack used everywhere below ---- */
 :root {
-    --font-stack: "Lilex", "JetBrainsMono Nerd Font", ui-monospace, SFMono-Regular, Menlo, Monaco,
+    --font-stack: "MonoLisa Nerd Font Mono", "JetBrainsMono Nerd Font", ui-monospace, SFMono-Regular, Menlo, Monaco,
     Consolas, "Liberation Mono", "Courier New", monospace !important;
 }
 
@@ -298,18 +298,3 @@ shreddit-comment pre {
 [class~="font-mono"] {
     font-family: var(--font-stack) !important;
 }
-
-/* ============================================================
-   11. NUKE LIGATURES
-   ============================================================ */
-/*code,
-pre,
-kbd,
-samp,
-tt,
-var,
-[class*="mono"]:not([class*="icon"]):not([class*="symbol"]):not([class*="emoji"]),
-[class*="code"]:not([class*="icon"]):not([class*="symbol"]):not([class*="emoji"]) {
-    font-feature-settings: "liga" 0, "calt" 0 !important;
-    font-variant-ligatures: none !important;
-}*/
