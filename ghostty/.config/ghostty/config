@@ -54,11 +54,10 @@ background-opacity = 0.9
 background-blur-radius = 50
 macos-titlebar-style = transparent
 window-decoration = auto
-macos-titlebar-style = tabs
 
 # Font
 font-size = 15
-font-family = MonoLisa Nerd Font Mono
+font-family = Lilex
 font-thicken = true
 
 # Cursor configurarion
