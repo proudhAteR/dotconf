@@ -84,5 +84,53 @@
     "bindings": {
       "cmd-shift-g g": "git_graph::Open"
     }
+  },
+  {
+    "context": "Pane",
+    "bindings": {
+      "cmd-k k": "pane::SplitDown"
+    }
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "cmd-k down": "pane::SplitDown"
+    }
+  },
+  {
+    "context": "Pane",
+    "bindings": {
+      "cmd-k j": "pane::SplitLeft"
+    }
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "cmd-k left": "pane::SplitLeft"
+    }
+  },
+  {
+    "context": "Pane",
+    "bindings": {
+      "cmd-k l": "pane::SplitRight"
+    }
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "cmd-k right": "pane::SplitRight"
+    }
+  },
+  {
+    "context": "Pane",
+    "bindings": {
+      "cmd-k i": "pane::SplitUp"
+    }
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "cmd-k up": "pane::SplitUp"
+    }
   }
 ]

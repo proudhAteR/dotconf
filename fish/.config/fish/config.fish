@@ -46,7 +46,7 @@ if status is-interactive
 
     # Fastfetch (System Info)
     if type -q fastfetch
-        fastfetch --config config.jsonc
+        fastfetch --config "$HOME/.config/fastfetch/config.jsonc"
     end
     abbr --add fast fastfetch
 
@@ -65,7 +65,7 @@ if status is-interactive
     # Force confirmation on overwrites/deletes
     alias mv="mv -i"
     alias cp="cp -i"
-    alias rm="rm -i"
+    alias rm="rm -I"
 
     # Modern 'ls' replacement: 'eza', otherwise standard 'ls'
     if type -q eza

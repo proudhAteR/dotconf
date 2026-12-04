@@ -49,16 +49,15 @@
 # resize-overlay-duration = 4s 200ms
 
 # UI/theme
-theme = Atom One Dark
+theme = Catppuccin Mocha
 background-opacity = 0.9
 background-blur-radius = 50
 macos-titlebar-style = transparent
 window-decoration = auto
 
 # Font
-font-size = 15
-font-family = Lilex
-font-thicken = true
+font-size = 13
+font-family = JetBrains Mono
 
 # Cursor configurarion
 cursor-style = block

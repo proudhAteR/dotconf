@@ -2,6 +2,7 @@
 # VERSION: 3.0
 SETUVAR --export CARAPACE_BRIDGES:zsh\x2cfish\x2cbash\x2cinshellisense
 SETUVAR --export EDITOR:zed\x20\x2d\x2dwait
+SETUVAR --export JAVA_HOME:/Library/Java/JavaVirtualMachines/temurin\x2d25\x2ejdk/Contents/Home
 SETUVAR --export ZOXIDE_INIT:zoxide\x20init\x20fish\x20\x7c\x20source
 SETUVAR __fish_initialized:4300
 SETUVAR _fisher_catppuccin_2F_fish_files:\x7e/\x2econfig/fish/themes/Catppuccin\x20Frappe\x2etheme\x1e\x7e/\x2econfig/fish/themes/Catppuccin\x20Macchiato\x2etheme\x1e\x7e/\x2econfig/fish/themes/Catppuccin\x20Mocha\x2etheme
@@ -13,4 +14,4 @@ SETUVAR _fisher_plugins:edouard\x2dlopez/ayu\x2dtheme\x2efish\x1eedc/bass\x1ejor
 SETUVAR _fisher_upgraded_to_4_4:\x1d
 SETUVAR ayu_variant:dark
 SETUVAR fish_greeting:\x1d
-SETUVAR fish_user_paths:/opt/homebrew/sbin\x1e/opt/homebrew/bin\x1e/Users/christianboleku/\x2ecargo/bin
+SETUVAR fish_user_paths:/Library/Java/JavaVirtualMachines/temurin\x2d25\x2ejdk/Contents/Home/bin\x1e/opt/homebrew/sbin\x1e/opt/homebrew/bin\x1e/Users/christianboleku/\x2ecargo/bin

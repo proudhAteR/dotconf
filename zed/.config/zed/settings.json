@@ -2,9 +2,10 @@
   // ──────────────────────────────────────────────────────────────────────────────
   // 🎨 THEME & FONTS
   // ──────────────────────────────────────────────────────────────────────────────,
-  "icon_theme": "Colored Zed Icons Theme Light",
-  "theme": "One Dark Pro",
-  "buffer_font_family": "Lilex",
+  "icon_theme": "Catppuccin Latte",
+  "theme": "Catppuccin Mocha - No Italics",
+  "buffer_font_family": "JetBrains Mono",
+  "ui_font_family": "JetBrains Mono",
   "buffer_font_fallbacks": [
     "Google Sans Code",
     "Lilex",
@@ -12,11 +13,13 @@
     "MonoLisa Nerd Font Mono",
     "JetBrainsMono Nerd Font",
     "SF Mono",
-    "Cascadia Code NF"
   ],
-  "ui_font_size": 15,
-  "buffer_font_size": 15,
-  "buffer_line_height": "comfortable",
+  "buffer_font_features": {
+    "liga": true,
+    "calt": true,
+  },
+  "ui_font_size": 13,
+  "buffer_font_size": 13,
   // ──────────────────────────────────────────────────────────────────────────────
   // 🖼️ UI COMPONENTS
   // ──────────────────────────────────────────────────────────────────────────────
@@ -34,16 +37,18 @@
     "file_icons": true
   },
   "toolbar": {
-    "breadcrumbs": false,
+    "breadcrumbs": true,
     "quick_actions": false,
     "code_actions": false
   },
   "file_finder": {
-    "modal_max_width": "full",
+    "prefill_query_from_selection": false,
+    "modal_max_width": "small",
     "include_ignored": "all",
     "file_icons": true,
     "skip_focus_for_active_in_search": true,
   },
+  "completion_menu_item_kind": "symbol",
   "title_bar": {
     "show_onboarding_banner": false,
     "show_menus": false,
@@ -54,6 +59,7 @@
   "indent_guides": {
     "enabled": false,
   },
+  "colorize_brackets": false,
   "cursor_animation": {
     "enabled": true
   },
@@ -67,7 +73,6 @@
     "trust_all_worktrees": true
   },
   "use_system_prompts": true,
-  "base_keymap": "VSCode",
   "cursor_shape": "block",
   "hide_mouse": "on_typing_and_action",
   "show_whitespaces": "selection",
@@ -80,6 +85,7 @@
     }
   },
   "current_line_highlight": "none",
+  "max_tabs": 1,
   // ──────────────────────────────────────────────────────────────────────────────
   // 🧠 AI & COMPLETIONS
   // ──────────────────────────────────────────────────────────────────────────────
@@ -114,6 +120,11 @@
     }
   },
   "agent": {
+    "profiles": {},
+    "sandbox_permissions": {
+      "allow_unsandboxed": true
+    },
+    "default_profile": "write",
     "tool_permissions": {
       "tools": {
         "terminal": {
@@ -130,7 +141,7 @@
     },
     "default_model": {
       "provider": "openai-subscribed",
-      "model": "gpt-6.1-sol",
+      "model": "gpt-5.6-sol",
       "enable_thinking": true,
       "effort": "medium"
     },
@@ -146,7 +157,7 @@
   // 🧰 FORMATTING
   // ──────────────────────────────────────────────────────────────────────────────
   "tab_size": 4,
-  "format_on_save": "on",
+  "format_on_save": "modifications",
   "formatter": "language_server",
   "remove_trailing_whitespace_on_save": true,
   "ensure_final_newline_on_save": true,
@@ -156,10 +167,8 @@
     "source.fixAll.ts": true,
     "source.organizeImports": true
   },
-  "soft_wrap": "prefer_line",
-  "wrap_guides": [
-    120
-  ],
+  "soft_wrap": "bounded",
+  "show_wrap_guides": false,
   "preferred_line_length": 120,
   "allow_rewrap": "in_comments",
   "auto_indent": "syntax_aware",
@@ -180,7 +189,7 @@
     "button": false,
     "scrollbar": {
       "show": "never"
-    }
+    },
   },
   "git_panel": {
     "tree_view": true,
@@ -188,6 +197,7 @@
     "dock": "right"
   },
   "outline_panel": {
+    "button": false,
     "dock": "right"
   },
   "collaboration_panel": {
@@ -232,7 +242,6 @@
         "vtsls",
         "!eslint"
       ],
-      "tab_size": 2
     },
     "JavaScript": {
       "language_servers": [
@@ -246,6 +255,11 @@
     }
   },
   "lsp": {
+    "jdtls": {
+      "settings": {
+        "jdk_auto_download": true
+      }
+    },
     "tailwindcss-language-server": {
       "settings": {
         "classFunctions": [
@@ -399,6 +413,6 @@
   // ──────────────────────────────────────────────────────────────────────────────
   "auto_update_extensions": {
     "fleet-themes": false,
-    "java": false
+    "java": true
   },
 }
