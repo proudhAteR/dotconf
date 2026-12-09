@@ -5,8 +5,8 @@
   "diff_view_style": "unified",
   "icon_theme": "Catppuccin Latte",
   "theme": "Tokyo Night",
-  "buffer_font_family": "Fira Code",
-  "ui_font_family": "Fira Code",
+  "buffer_font_family": "JetBrains Mono",
+  "ui_font_family": "JetBrains Mono",
   "buffer_font_fallbacks": [
     "Google Sans Code",
     "Lilex",
@@ -63,7 +63,7 @@
     "enabled": true
   },
   "gutter": {
-    "folds": false,
+    "folds": true,
   },
   // ──────────────────────────────────────────────────────────────────────────────
   // ✍️ EDITOR BEHAVIOR

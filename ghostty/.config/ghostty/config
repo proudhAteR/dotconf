@@ -56,7 +56,8 @@ macos-titlebar-style = transparent
 window-decoration = auto
 
 # Font
-font-family = Fira Code
+font-size = 15
+font-family = JetBrains Mono
 
 # Cursor configurarion
 cursor-style = block
