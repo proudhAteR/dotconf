@@ -50,14 +50,13 @@
 
 # UI/theme
 theme = Catppuccin Mocha
-background-opacity = 0.9
-background-blur-radius = 50
+background-opacity = 0.85
+background-blur-radius = 75
 macos-titlebar-style = transparent
 window-decoration = auto
 
 # Font
-font-size = 13
-font-family = JetBrains Mono
+font-family = Fira Code
 
 # Cursor configurarion
 cursor-style = block

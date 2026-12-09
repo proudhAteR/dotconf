@@ -2,10 +2,11 @@
   // ──────────────────────────────────────────────────────────────────────────────
   // 🎨 THEME & FONTS
   // ──────────────────────────────────────────────────────────────────────────────,
+  "diff_view_style": "unified",
   "icon_theme": "Catppuccin Latte",
-  "theme": "Catppuccin Mocha - No Italics",
-  "buffer_font_family": "JetBrains Mono",
-  "ui_font_family": "JetBrains Mono",
+  "theme": "Tokyo Night",
+  "buffer_font_family": "Fira Code",
+  "ui_font_family": "Fira Code",
   "buffer_font_fallbacks": [
     "Google Sans Code",
     "Lilex",
@@ -18,8 +19,6 @@
     "liga": true,
     "calt": true,
   },
-  "ui_font_size": 13,
-  "buffer_font_size": 13,
   // ──────────────────────────────────────────────────────────────────────────────
   // 🖼️ UI COMPONENTS
   // ──────────────────────────────────────────────────────────────────────────────
@@ -43,7 +42,7 @@
   },
   "file_finder": {
     "prefill_query_from_selection": false,
-    "modal_max_width": "small",
+    "modal_max_width": "medium",
     "include_ignored": "all",
     "file_icons": true,
     "skip_focus_for_active_in_search": true,
@@ -127,6 +126,9 @@
     "default_profile": "write",
     "tool_permissions": {
       "tools": {
+        "skill": {
+          "default": "allow"
+        },
         "terminal": {
           "default": "allow"
         },
@@ -141,9 +143,9 @@
     },
     "default_model": {
       "provider": "openai-subscribed",
-      "model": "gpt-5.6-sol",
+      "model": "gpt-6.2-sol",
       "enable_thinking": true,
-      "effort": "medium"
+      "effort": "low"
     },
     "dock": "left",
     "favorite_models": [],
@@ -167,9 +169,6 @@
     "source.fixAll.ts": true,
     "source.organizeImports": true
   },
-  "soft_wrap": "bounded",
-  "show_wrap_guides": false,
-  "preferred_line_length": 120,
   "allow_rewrap": "in_comments",
   "auto_indent": "syntax_aware",
   "always_treat_brackets_as_autoclosed": true,
@@ -415,4 +414,6 @@
     "fleet-themes": false,
     "java": true
   },
+  "ui_font_size": 15,
+  "buffer_font_size": 15,
 }
