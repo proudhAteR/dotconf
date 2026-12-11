@@ -4,9 +4,9 @@
   // ──────────────────────────────────────────────────────────────────────────────,
   "diff_view_style": "unified",
   "icon_theme": "Catppuccin Latte",
-  "theme": "Tokyo Night",
-  "buffer_font_family": "JetBrains Mono",
-  "ui_font_family": "JetBrains Mono",
+  "theme": "Catppuccin Mocha (Blur) [Heavy]",
+  "buffer_font_family": "Lilex",
+  "ui_font_family": "Lilex",
   "buffer_font_fallbacks": [
     "Google Sans Code",
     "Lilex",
@@ -47,7 +47,6 @@
     "file_icons": true,
     "skip_focus_for_active_in_search": true,
   },
-  "completion_menu_item_kind": "symbol",
   "title_bar": {
     "show_onboarding_banner": false,
     "show_menus": false,
@@ -63,7 +62,7 @@
     "enabled": true
   },
   "gutter": {
-    "folds": true,
+    "folds": false,
   },
   // ──────────────────────────────────────────────────────────────────────────────
   // ✍️ EDITOR BEHAVIOR
@@ -74,7 +73,6 @@
   "use_system_prompts": true,
   "cursor_shape": "block",
   "hide_mouse": "on_typing_and_action",
-  "show_whitespaces": "selection",
   "scroll_beyond_last_line": "off",
   "double_click_in_multibuffer": "open",
   "confirm_quit": false,
@@ -119,6 +117,9 @@
     }
   },
   "agent": {
+    "threads_sidebar": {
+      "position": "right"
+    },
     "profiles": {},
     "sandbox_permissions": {
       "allow_unsandboxed": true
@@ -147,7 +148,7 @@
       "enable_thinking": true,
       "effort": "low"
     },
-    "dock": "left",
+    "dock": "right",
     "favorite_models": [],
     "model_parameters": [],
     "commit_message_model": {
@@ -196,8 +197,7 @@
     "dock": "right"
   },
   "outline_panel": {
-    "button": false,
-    "dock": "right"
+    "dock": "left"
   },
   "collaboration_panel": {
     "dock": "right"
