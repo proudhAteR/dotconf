@@ -1,0 +1,11 @@
+#!/bin/bash
+
+options=(
+    style=square
+    width=8.5
+    hidpi=on
+    active_color=0xff8ba4b0    # Kanagawa Dragon blue
+    inactive_color=0x00000000 # Hide borders on inactive windows
+)
+
+borders "${options[@]}"

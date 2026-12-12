@@ -32,7 +32,7 @@ $cmd_duration\
 $line_break\
 $character"""
 
-palette = 'catppuccin_frappe'
+palette = 'kanagawa_dragon'
 command_timeout = 5000
 
 [fill]
@@ -409,3 +409,46 @@ surface0 = "#1a1a1a"
 base = "#101010"
 mantle = "#0c0c0c"
 crust = "#0c0c0c"
+
+[palettes.kanagawa_dragon]
+bg = "#181616"
+fg = "#c5c9c5"
+muted = "#a6a69c"
+red = "#c4746e"
+bright_red = "#e46876"
+green = "#8a9a7b"
+bright_green = "#87a987"
+yellow = "#c4b28a"
+bright_yellow = "#e6c384"
+blue = "#8ba4b0"
+bright_blue = "#7fb4ca"
+magenta = "#a292a3"
+bright_magenta = "#938aa9"
+cyan = "#8ea4a2"
+bright_cyan = "#7aa89f"
+selection_bg = "#2d4f67"
+selection_fg = "#c8c093"
+
+# Map the color names used by the prompt to Kanagawa Dragon colors.
+rosewater = "#b98d7b"
+flamingo = "#b6927b"
+pink = "#a292a3"
+mauve = "#8992a7"
+maroon = "#e46876"
+peach = "#b6927b"
+teal = "#8ea4a2"
+sky = "#7fb4ca"
+sapphire = "#8ba4b0"
+lavender = "#938aa9"
+text = "#c5c9c5"
+subtext1 = "#c8c093"
+subtext0 = "#a6a69c"
+overlay2 = "#9e9b93"
+overlay1 = "#7a8382"
+overlay0 = "#737c73"
+surface2 = "#625e5a"
+surface1 = "#393836"
+surface0 = "#282727"
+base = "#181616"
+mantle = "#12120f"
+crust = "#0d0c0c"

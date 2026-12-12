@@ -8,7 +8,9 @@ config-version = 2
 
 # You can use it to add commands that run after AeroSpace startup.
 # Available commands : https://nikitabobko.github.io/AeroSpace/commands
-after-startup-command = []
+after-startup-command = [
+    'exec-and-forget borders'
+]
 
 # Start AeroSpace at login
 start-at-login = true
@@ -77,7 +79,7 @@ gaps.inner.horizontal = 10
 gaps.inner.vertical =   15
 gaps.outer.left =       10
 gaps.outer.bottom =     15
-gaps.outer.top =        15
+gaps.outer.top =        45
 gaps.outer.right =      10
 
 # 'main' binding mode declaration
