@@ -1,7 +1,14 @@
 {
     "font": {
-        "face": "Lilex",
-        "size": 15
+        "face": "JetBrainsMono Nerd Font",
+        "size": 13,
+        "weight": 600,
+        "thick": true,
+        "features": {
+            "liga": true,
+            "calt": true
+        }
+
     },
     "petals": [
         {
@@ -18,12 +25,24 @@
                     "to": "ui_font_size"
                 },
                 {
+                    "from": "font.weight",
+                    "to": "ui_font_weight"
+                },
+                {
                     "from": "font.face",
                     "to": "buffer_font_family"
                 },
                 {
                     "from": "font.size",
                     "to": "buffer_font_size"
+                },
+                {
+                    "from": "font.weight",
+                    "to": "buffer_font_weight"
+                },
+                {
+                    "from": "font.features",
+                    "to": "buffer_font_features"
                 }
             ]
         },
@@ -39,6 +58,10 @@
                 {
                     "from": "font.size",
                     "to": "font-size"
+                },
+                {
+                    "from": "font.thick",
+                    "to": "font-thicken"
                 }
             ]
         }

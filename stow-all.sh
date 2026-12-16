@@ -1,16 +1,14 @@
 #!/usr/bin/env bash
+set -e
 
-# Default to verbose restow (-vR). 
-# You can pass arguments like -D to unstow all: ./stow-all.sh -D
-FLAGS="${@:- -vR}"
+cd "$(dirname "$0")"
+if [[ $# -eq 0 ]]; then
+    set -- -vR
+fi
 
-for dir in */; do
-    # Remove trailing slash
-    dir=${dir%/}
-    
-    # Skip hidden directories (like .git)
-    [[ "$dir" == .* ]] && continue
-    
-    echo "Working on $dir..."
-    stow $FLAGS "$dir"
+# Only directories with a .config tree are Stow packages.
+packages=()
+for config in */.config/; do
+    packages+=("${config%/.config/}")
 done
+stow --ignore='^\.DS_Store$' "$@" "${packages[@]}"

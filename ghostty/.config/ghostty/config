@@ -55,8 +55,9 @@ background-blur-radius = 80
 macos-titlebar-style = transparent
 
 # Font
-font-size = 15
-font-family = Lilex
+font-size = 13
+font-family = JetBrainsMono Nerd Font
+font-thicken = true
 
 # Cursor configurarion
 cursor-style = block

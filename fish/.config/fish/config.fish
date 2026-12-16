@@ -116,7 +116,7 @@ if status is-interactive
     abbr --add ghs "git log --graph --decorate --all" #git history
 
     #Github CLI
-    abbr --add g- "gh dash"
+    abbr --add gpr "gh dash"
     abbr --add gw "gh repo view --web"
 
     # Docker
@@ -143,7 +143,6 @@ if status is-interactive
     alias conf="zed ~/dotconf"
     alias sam="docker_purge" # script created by sam to purge docker https://github.com/sam0rr/docker_purge.git
     alias boo="ghostty +boo"
-    alias sf="set-font"
 
     #docs
     abbr --add ffdoc "cat ~/dotconf/fish/.config/fish/fzf.txt"

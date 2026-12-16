@@ -114,6 +114,8 @@ gaps.outer.right =      10
     # See: https://nikitabobko.github.io/AeroSpace/commands#layout
     alt-slash = 'layout tiles vertical horizontal'
     alt-period = 'layout accordion horizontal vertical'
+    alt-b = 'balance-sizes'
+
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#focus
     # Arrow cluster: I = up, J = left, K = down, L = right
@@ -131,6 +133,7 @@ gaps.outer.right =      10
     # See: https://nikitabobko.github.io/AeroSpace/commands#resize
     alt-ctrl-minus = 'resize smart -50'
     alt-ctrl-equal = 'resize smart +50'
+    alt-ctrl-backslash = 'fullscreen'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#workspace
     alt-a = 'workspace 1'
@@ -162,6 +165,9 @@ gaps.outer.right =      10
 
     cmd-h = [] # Disable "hide application"
     cmd-alt-h = [] # Disable "hide others"
+
+    # screenchots to clipboard
+    alt-shift-s = 'exec-and-forget screencapture -i -c'
 
 # 'service' binding mode declaration.
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes

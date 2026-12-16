@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 202" width="960" height="202">
+  <title>Kanagawa Dragon — normal and bright terminal colors</title>
+  <rect width="960" height="202" rx="12" fill="#181616"/>
+  <g text-anchor="middle" font-family="monospace" font-size="17" fill="#c5c9c5">
+    <rect x="18" y="16" width="112" height="52" rx="4" fill="#0d0c0c"/>
+    <text x="74" y="92">#0d0c0c</text>
+    <rect x="134" y="16" width="112" height="52" rx="4" fill="#c4746e"/>
+    <text x="190" y="92">#c4746e</text>
+    <rect x="250" y="16" width="112" height="52" rx="4" fill="#8a9a7b"/>
+    <text x="306" y="92">#8a9a7b</text>
+    <rect x="366" y="16" width="112" height="52" rx="4" fill="#c4b28a"/>
+    <text x="422" y="92">#c4b28a</text>
+    <rect x="482" y="16" width="112" height="52" rx="4" fill="#8ba4b0"/>
+    <text x="538" y="92">#8ba4b0</text>
+    <rect x="598" y="16" width="112" height="52" rx="4" fill="#a292a3"/>
+    <text x="654" y="92">#a292a3</text>
+    <rect x="714" y="16" width="112" height="52" rx="4" fill="#8ea4a2"/>
+    <text x="770" y="92">#8ea4a2</text>
+    <rect x="830" y="16" width="112" height="52" rx="4" fill="#c8c093"/>
+    <text x="886" y="92">#c8c093</text>
+    <rect x="18" y="106" width="112" height="52" rx="4" fill="#a6a69c"/>
+    <text x="74" y="182">#a6a69c</text>
+    <rect x="134" y="106" width="112" height="52" rx="4" fill="#e46876"/>
+    <text x="190" y="182">#e46876</text>
+    <rect x="250" y="106" width="112" height="52" rx="4" fill="#87a987"/>
+    <text x="306" y="182">#87a987</text>
+    <rect x="366" y="106" width="112" height="52" rx="4" fill="#e6c384"/>
+    <text x="422" y="182">#e6c384</text>
+    <rect x="482" y="106" width="112" height="52" rx="4" fill="#7fb4ca"/>
+    <text x="538" y="182">#7fb4ca</text>
+    <rect x="598" y="106" width="112" height="52" rx="4" fill="#938aa9"/>
+    <text x="654" y="182">#938aa9</text>
+    <rect x="714" y="106" width="112" height="52" rx="4" fill="#7aa89f"/>
+    <text x="770" y="182">#7aa89f</text>
+    <rect x="830" y="106" width="112" height="52" rx="4" fill="#c5c9c5"/>
+    <text x="886" y="182">#c5c9c5</text>
+  </g>
+</svg>
