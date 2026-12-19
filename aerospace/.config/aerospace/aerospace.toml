@@ -52,9 +52,7 @@ automatically-unhide-macos-hidden-apps = false
 # even when they are invisible.
 # This config option is only available since 'config-version = 2'
 # Fallback value (if you omit the key): persistent-workspaces = []
-persistent-workspaces = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B",
-                         "C", "D", "E", "F", "G", "I", "M", "N", "O", "P", "Q",
-                         "R", "S", "T", "U", "V", "W", "X", "Y", "Z"]
+persistent-workspaces = ["A", "S", "D", "F", "Z", "X", "C", "V"]
 
 # A callback that runs every time binding mode changes
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
@@ -136,24 +134,24 @@ gaps.outer.right =      10
     alt-ctrl-backslash = 'fullscreen'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#workspace
-    alt-a = 'workspace 1'
-    alt-s = 'workspace 2'
-    alt-d = 'workspace 3'
-    alt-f = 'workspace 4'
-    alt-z = 'workspace 5'
-    alt-x = 'workspace 6'
-    alt-c = 'workspace 7'
-    alt-v = 'workspace 8'
+    alt-a = 'workspace A'
+    alt-s = 'workspace S'
+    alt-d = 'workspace D'
+    alt-f = 'workspace F'
+    alt-z = 'workspace Z'
+    alt-x = 'workspace X'
+    alt-c = 'workspace C'
+    alt-v = 'workspace V'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#move-node-to-workspace
-    alt-ctrl-a = 'move-node-to-workspace 1'
-    alt-ctrl-s = 'move-node-to-workspace 2'
-    alt-ctrl-d = 'move-node-to-workspace 3'
-    alt-ctrl-f = 'move-node-to-workspace 4'
-    alt-ctrl-z = 'move-node-to-workspace 5'
-    alt-ctrl-x = 'move-node-to-workspace 6'
-    alt-ctrl-c = 'move-node-to-workspace 7'
-    alt-ctrl-v = 'move-node-to-workspace 8'
+    alt-ctrl-a = 'move-node-to-workspace A'
+    alt-ctrl-s = 'move-node-to-workspace S'
+    alt-ctrl-d = 'move-node-to-workspace D'
+    alt-ctrl-f = 'move-node-to-workspace F'
+    alt-ctrl-z = 'move-node-to-workspace Z'
+    alt-ctrl-x = 'move-node-to-workspace X'
+    alt-ctrl-c = 'move-node-to-workspace C'
+    alt-ctrl-v = 'move-node-to-workspace V'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#workspace-back-and-forth
     alt-tab = 'workspace-back-and-forth'
