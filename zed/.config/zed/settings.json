@@ -3,7 +3,7 @@
   // 🎨 THEME & FONTS
   // ──────────────────────────────────────────────────────────────────────────────,
   "diff_view_style": "unified",
-  "icon_theme": "Catppuccin Latte",
+  "icon_theme": "Min Icons",
   "theme": "Kanagawa Dragon (Blur, Comment Italics)",
   "buffer_font_family": "JetBrainsMono Nerd Font",
   "ui_font_family": "JetBrainsMono Nerd Font",
@@ -68,7 +68,7 @@
   "gutter": {
     "folds": false,
     "git_gutter_width": {
-      "custom": 3.25
+      "custom": 3.5
     }
   },
   // ──────────────────────────────────────────────────────────────────────────────
@@ -90,6 +90,12 @@
   },
   "current_line_highlight": "none",
   "max_tabs": 1,
+  "diagnostics": {
+    "include_warnings": true,
+    "inline": {
+      "enabled": true
+    }
+  },
   // ──────────────────────────────────────────────────────────────────────────────
   // 🧠 AI & COMPLETIONS
   // ──────────────────────────────────────────────────────────────────────────────
@@ -132,7 +138,7 @@
     "sandbox_permissions": {
       "allow_unsandboxed": true
     },
-    "default_profile": "write",
+    "default_profile": "ask",
     "tool_permissions": {
       "tools": {
         "fetch": {
